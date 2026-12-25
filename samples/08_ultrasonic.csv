@@ -1,0 +1,5 @@
+time_s,distance_cm
+0.0,20.00
+0.5,TIMEOUT
+1.0,31.25
+1.5,nan

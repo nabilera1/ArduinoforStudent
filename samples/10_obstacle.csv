@@ -1,0 +1,5 @@
+time_s,state
+0.0,1
+0.5,ERROR
+1.0,0
+1.5,nan

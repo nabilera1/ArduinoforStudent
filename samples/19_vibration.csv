@@ -1,0 +1,5 @@
+time_s,detected_window
+0.0,0
+0.5,ERROR
+1.0,1
+1.5,nan

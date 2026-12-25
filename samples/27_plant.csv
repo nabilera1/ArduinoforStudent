@@ -1,0 +1,5 @@
+time_s,raw,relative_index,needs_check
+0.0,760,10.0,1
+0.5,ERROR,,
+1.0,500,75.0,0
+1.5,nan,,

@@ -1,5 +1,5 @@
 {
-  "checks": 1096,
+  "checks": 1242,
   "passed": true,
   "errors": [],
   "scope": "Local links, Markdown, Python parser/analysis behavior, PPT package counts. No board compilation, hardware or live WikiDocs verification."

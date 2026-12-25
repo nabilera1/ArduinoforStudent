@@ -1,0 +1,5 @@
+time_s,raw,lamp_on
+0.0,350,1
+0.5,ERROR,
+1.0,650,0
+1.5,nan,
