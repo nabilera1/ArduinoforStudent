@@ -1,0 +1,5 @@
+time_s,temperature_c
+0.0,24.41
+0.5,ERROR
+1.0,27.34
+1.5,nan

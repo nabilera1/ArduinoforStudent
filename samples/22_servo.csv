@@ -1,0 +1,5 @@
+time_s,command_deg
+0.0,30
+0.5,ERROR
+1.0,90
+1.5,nan

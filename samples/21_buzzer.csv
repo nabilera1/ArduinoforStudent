@@ -1,0 +1,5 @@
+time_s,command_hz
+0.0,440
+0.5,ERROR
+1.0,660
+1.5,nan
